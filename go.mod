@@ -19,7 +19,7 @@ require (
 	github.com/goccy/go-json v0.12.0
 	github.com/labstack/echo/v5 v5.5.0
 	github.com/pkg/errors v0.9.1
-	github.com/yuin/goldmark v1.8.7
+	github.com/yuin/goldmark v1.8.8
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.51.0 // indirect
 )
