@@ -2,6 +2,16 @@
 
 簡易なステータスページを作成するツールです
 
+## リリースアーカイブの検証
+
+GitHub Releasesからダウンロードしたアーカイブのビルド来歴は、GitHub CLIで検証できます。
+
+```sh
+gh attestation verify statusboard_linux_amd64.zip --repo monitoring-forge/statusboard
+```
+
+arm64版も、ファイル名を `statusboard_linux_arm64.zip` に変更して同様に検証できます。この証明は対応後に公開されたリリースが対象です。
+
 ## 起動方法
 
 `--toml` と `--data` は必須です。
